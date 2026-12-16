@@ -1,5 +1,9 @@
 # text2cypher-metagraph-agent
 
+This project provides an agent that uses a metagraph to help Text2Cypher produce more accurate queries. The metagraph is a representation of the graph model stored in the graph itself, with a description of each node type. The agent uses it to identify the subschema relevant to a user's question, so Text2Cypher sees a narrower view of the schema: only the parts that matter for that question.
+
+Storing the graph model in the graph is a pattern that teams often build ad hoc. This project aims to provide a standardized approach, and it complements the techniques explored in [`query-subschema`](https://github.com/neo4j-field/query-subschema).
+
 ## Configuration
 
 Copy `.env.example` to `.env` and fill in your Neo4j and Anthropic credentials. Never commit `.env`.
